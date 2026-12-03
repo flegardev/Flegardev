@@ -13,7 +13,7 @@ Software developer based in Slovenia. I build interfaces, APIs, and practical to
 - [Drivewise](https://github.com/flegardev/Drivewise): typed telemetry calculations, validated geographic distances, and reusable React trip components.
 - [Pulse Fitness Tracker](https://github.com/flegardev/Pulse-fitness-tracker): workout analytics and React components with tested input boundaries.
 
-The portfolio includes [five case studies](https://flegardev-portfolio.vercel.app/#work), real product screenshots, architecture explanations, and explicit verification status.
+The [portfolio](https://flegardev-portfolio.vercel.app/#work) includes screenshots, architecture and test evidence for [Recepti](https://flegardev-portfolio.vercel.app/work/recepti), [DeloHubSI](https://flegardev-portfolio.vercel.app/work/delohub-si) and [WTFCode](https://flegardev-portfolio.vercel.app/work/wtfcode).
 
 ## Chrome extensions
 
