@@ -6,9 +6,10 @@ Software developer based in Slovenia. I build interfaces, APIs, and practical to
 
 ## Selected work
 
-- [Nana's Recipes](https://github.com/flegardev/Recepti): a private household cookbook with pantry matching, shopping lists, and an isolated [public sample](https://recepti-rho.vercel.app/preview). Built with Next.js, React, TypeScript, and Supabase. Production Google owner sign-in, persisted recipe browsing and owner diagnostics were verified on 13 October 2026; record mutations and cross-owner isolation still need live verification. The maintenance PR remains draft pending an unpatched development dependency advisory.
+- [Nana's Recipes](https://github.com/flegardev/Recepti) is a private household cookbook built with Next.js, TypeScript and Supabase. A signed-in production smoke covered the recipe list and owner diagnostics. The database test suite covers shared-household writes and outsider isolation. [Public sample](https://recepti-rho.vercel.app/preview) · [Release CI](https://github.com/flegardev/Recepti/actions/runs/46950841313)
+- [DeloHubSI](https://github.com/flegardev/DeloHubSI) is a Slovenian job marketplace with candidate, employer and administrator workflows. It uses Laravel, Vue, PostgreSQL and Redis. Post-merge CI covers migrations, authorization and frontend behavior. [Main CI](https://github.com/flegardev/DeloHubSI/actions/runs/46953936315)
+- [WTFCode](https://github.com/flegardev/WTFCode) analyzes repositories through durable scan queues, code maps and source-linked results. Its PHP, Node.js and PostgreSQL pilot candidate passed a container smoke covering public repository imports and worker processing. Hosted validation and image security review remain open. [Pilot PR](https://github.com/flegardev/WTFCode/pull/4)
 - [Borza Academy](https://github.com/flegardev/Borza): financial education and a deterministic market simulator with a Next.js frontend and FastAPI backend. The [public homepage](https://borza-pi.vercel.app) is available; the API is awaiting hosting recovery.
-- [WTFCode](https://github.com/flegardev/WTFCode): evidence-backed repository analysis, static dependency maps, and durable scan queues. Built with PHP, Node.js analysis tooling, and PostgreSQL. Full hosted operation requires database and worker recovery.
 - [Drivewise](https://github.com/flegardev/Drivewise): typed telemetry calculations, validated geographic distances, and reusable React trip components.
 - [Pulse Fitness Tracker](https://github.com/flegardev/Pulse-fitness-tracker): workout analytics and React components with tested input boundaries.
 
@@ -24,6 +25,6 @@ Source upgrades and Store publication are separate. New packages have not been u
 
 ## Technologies demonstrated in these repositories
 
-TypeScript, React, Next.js, Python/FastAPI, PHP, PostgreSQL, Supabase, SQLAlchemy, Docker, GitHub Actions, Vercel, and automated browser testing.
+TypeScript, React, Next.js, Vue, Python/FastAPI, PHP/Laravel, PostgreSQL, Redis, Supabase, SQLAlchemy, Docker, GitHub Actions, Vercel, and automated browser testing.
 
 Repository source, local tests, and hosted operation are different kinds of evidence. Project descriptions identify which have been verified; they do not imply employment history, clients, or production scale.
