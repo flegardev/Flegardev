@@ -5,27 +5,23 @@
 
 # Tini Flegar · FlegarDev
 
-I’m an independent software developer based in Slovenia. I build web applications and the interfaces, APIs and databases behind them.
+Software engineer based in Slovenia. I build developer tools, browser extensions and web applications. I’m particularly interested in how software handles interrupted work, private data and recovery.
 
-[Portfolio](https://flegardev-portfolio.vercel.app/) · [Selected projects](https://flegardev-portfolio.vercel.app/#work) · [Business email](mailto:flegardev@gmail.com) · [+386 70 559 808](tel:+38670559808)
+[Portfolio](https://flegardev-portfolio.vercel.app/) · [Email](mailto:flegardev@gmail.com)
 
 ## Selected work
 
 | Project | Engineering focus | Evidence |
 | --- | --- | --- |
-| [Nana’s Recipes](https://github.com/flegardev/Recepti) | A Next.js household cookbook with recipe matching and Supabase access rules | [Case study](https://flegardev-portfolio.vercel.app/work/recepti) · [Sample kitchen](https://recepti-rho.vercel.app/preview) |
-| [DeloHubSI](https://github.com/flegardev/DeloHubSI) | A Laravel and Vue job marketplace with scoped résumé access and queue workers | [Case study](https://flegardev-portfolio.vercel.app/work/delohub-si) · [CI](https://github.com/flegardev/DeloHubSI/actions) |
 | [WTFCode](https://github.com/flegardev/WTFCode) | A PHP and Node.js repository analysis tool with source-linked results | [Case study](https://flegardev-portfolio.vercel.app/work/wtfcode) · [CI](https://github.com/flegardev/WTFCode/actions) |
+| [AvtoNetGaraža](https://github.com/flegardev/Avtonet-garage) | Save car listings locally and compare how asking prices change. | [Source and checks](https://github.com/flegardev/Avtonet-garage/actions) |
+| [DeloHubSI](https://github.com/flegardev/DeloHubSI) | A Laravel and Vue job marketplace with scoped résumé access and queue workers | [Case study](https://flegardev-portfolio.vercel.app/work/delohub-si) · [CI](https://github.com/flegardev/DeloHubSI/actions) |
 | [Borza Academy](https://github.com/flegardev/Borza) | Multilingual financial education and deterministic simulation with Next.js and FastAPI | [Case study](https://flegardev-portfolio.vercel.app/work/borza) · [Public homepage](https://borza-pi.vercel.app) |
-| [DriveWise](https://github.com/flegardev/Drivewise) | TypeScript telemetry calculations and React trip components | [Case study](https://flegardev-portfolio.vercel.app/work/drivewise) |
-| [Pulse](https://github.com/flegardev/Pulse-fitness-tracker) | Workout analytics, explicit formulas and React summaries | [Case study](https://flegardev-portfolio.vercel.app/work/pulse) |
-
-I also maintain Android projects in the Kissaten family and browser extensions such as [AvtoNetGaraža](https://github.com/flegardev/Avtonet-garage), [YouTube Focus Mode](https://github.com/flegardev/YouTube-focus) and [Auto Life Logger](https://github.com/flegardev/Auto-life-logger). The individual repositories record source, store and verification status.
+| [YouTube Focus](https://github.com/flegardev/YouTube-focus) | Choose which distractions to hide and set a timed break. | [Checks](https://github.com/flegardev/YouTube-focus/actions) |
+| [Nana’s Recipes](https://github.com/flegardev/Recepti) | A Vite and TypeScript cookbook with a service worker and Supabase authentication. | [Implementation](https://github.com/flegardev/Recepti/tree/main/src) |
 
 ## How I work
 
-- **Interfaces and APIs** with TypeScript, React, Next.js, Vue, Laravel and FastAPI.
-- **Data and operations** with PostgreSQL, Supabase, Redis, Docker, GitHub Actions and Vercel.
-- **Verification** through domain tests, permission checks, browser tests and reproducible builds.
+I start with a user task and follow it through the interface, API and storage layer. For a job application that means checking who can open the résumé. For a repository scan it means finding out what happens if a worker stops halfway through.
 
-I start with the workflow, define who can read and write the data, and test the main path and the failures around it. Each case study links back to the implementation and records the checks that were run.
+[All repositories](https://github.com/flegardev?tab=repositories)
