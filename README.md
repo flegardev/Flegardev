@@ -10,8 +10,6 @@ Software developer based in Slovenia. I build interfaces, APIs, and practical to
 - [DeloHubSI](https://github.com/flegardev/DeloHubSI) is a Slovenian job marketplace with candidate, employer and administrator workflows. It uses Laravel, Vue, PostgreSQL and Redis. Post-merge CI covers migrations, authorization and frontend behavior. [Main CI](https://github.com/flegardev/DeloHubSI/actions/runs/46953936315)
 - [WTFCode](https://github.com/flegardev/WTFCode) analyzes repositories through durable scan queues, code maps and source-linked results. Its PHP, Node.js and PostgreSQL pilot candidate passed a container smoke covering public repository imports and worker processing. Hosted validation and image security review remain open. [Pilot PR](https://github.com/flegardev/WTFCode/pull/4)
 - [Borza Academy](https://github.com/flegardev/Borza): financial education and a deterministic market simulator with a Next.js frontend and FastAPI backend. The [public homepage](https://borza-pi.vercel.app) is available; the API is awaiting hosting recovery.
-- [Drivewise](https://github.com/flegardev/Drivewise): typed telemetry calculations, validated geographic distances, and reusable React trip components.
-- [Pulse Fitness Tracker](https://github.com/flegardev/Pulse-fitness-tracker): workout analytics and React components with tested input boundaries.
 
 The [portfolio](https://flegardev-portfolio.vercel.app/#work) includes screenshots, architecture and test evidence for [Recepti](https://flegardev-portfolio.vercel.app/work/recepti), [DeloHubSI](https://flegardev-portfolio.vercel.app/work/delohub-si) and [WTFCode](https://flegardev-portfolio.vercel.app/work/wtfcode).
 
